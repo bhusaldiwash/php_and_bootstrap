@@ -2,7 +2,7 @@ git init
 copy repo link
 git remote add origin paste the link
 git add .
-git commit-m"my-first commit with bootstrap"
+git commit -m"my-first commit with bootstrap"
 git push origin master
 
 rajivbikram/kryptos-blog
